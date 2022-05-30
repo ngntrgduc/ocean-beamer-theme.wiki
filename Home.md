@@ -27,6 +27,7 @@ At
 }
 ```
 change `HCMUS, \large VNUHCM - University of Science \\Faculty of Mathematics and Computer Science\\` to your new institute name.
+
 **Note:** the `[HCMUS]` will be displayed in the footer of the slide (next to the author name). And the `\large VNUHCM - University of Science \\Faculty of Mathematics and Computer Science\\` will be displayed at the title slide(first slide).
 
 ## How to hide date ?
