@@ -7,7 +7,7 @@ At
 ```
 change `Ocean Beamer Theme` to your new title.
 
-**Note:** the `[Ocean Beamer Theme]` will be displayed in the header of the slide. And the `{\huge Ocean Beamer Theme}` will be displayed at the title slide(first slide).
+**Note:** the `[Ocean Beamer Theme]` will be displayed in the header of the slide. And the `{\huge Ocean Beamer Theme}` will be displayed at the title slide (first slide).
 
 ## How to change the author name ?
 At
@@ -16,7 +16,7 @@ At
 ```
 change `ngntrgduc, Nguyen Trung Duc` to your new author name.
 
-**Note:** the `[ngntrgduc]` will be displayed in the footer of the slide. And the `{\large Nguyen Trung Duc}` will be displayed at the title slide(first slide).
+**Note:** the `[ngntrgduc]` will be displayed in the footer of the slide. And the `{\large Nguyen Trung Duc}` will be displayed at the title slide (first slide).
 
 ## How to change the institute name ?
 At
@@ -28,7 +28,7 @@ At
 ```
 change `HCMUS, \large VNUHCM - University of Science \\Faculty of Mathematics and Computer Science\\` to your new institute name.
 
-**Note:** the `[HCMUS]` will be displayed in the footer of the slide (next to the author name). And the `\large VNUHCM - University of Science \\Faculty of Mathematics and Computer Science\\` will be displayed at the title slide(first slide).
+**Note:** the `[HCMUS]` will be displayed in the footer of the slide (next to the author name). And the `\large VNUHCM - University of Science \\Faculty of Mathematics and Computer Science\\` will be displayed at the title slide (first slide).
 
 ## How to hide date ?
 At 
