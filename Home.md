@@ -39,12 +39,3 @@ change it to
 ```latex
 \date{}
 ```
-
-## Change color of header and footer
-At 
-```latex
-\definecolor{MyCyan1}{RGB}{0, 170, 170}
-\definecolor{MyCyan2}{RGB}{0, 221, 221}
-\definecolor{MyCyan3}{RGB}{68, 255, 255}
-```
-change to the color you want in RGB
