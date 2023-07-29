@@ -76,3 +76,14 @@ change it to
 }
 \makeatother
 ```
+
+## Show subsection (hide others) at begin sections in table of contents
+Add this to the `AtBeginSection` setup
+```tex
+\tableofcontents[
+    currentsection,   
+    sections=1-4, % sections=5-8,
+    sectionstyle=show/show,
+    subsectionstyle=show/shaded/hide
+]
+```
