@@ -1,4 +1,4 @@
-***Here is some guide to help you create you presentation with my template :3***
+***Here is some guide to help you create you presentation with ocean beamer theme***🐧
 
 ## Change title of the presentation
 At 
@@ -102,5 +102,53 @@ Add this to the `AtBeginSection` setup
 \setbeamertemplate{enumerate subsubitem}{
   \usebeamercolor{item projected}
   \raisebox{0.5pt}{\colorbox{ocean}{\color{white}\scriptsize\insertenumlabel.\insertsubenumlabel.\insertsubsubenumlabel}}
+}
+```
+
+## Insert logo
+```tex
+% At the bottom right :
+\titlegraphic{
+    \begin{tikzpicture}[overlay,remember picture]
+        \node[left=0cm] at (current page.-30){
+            \includegraphics[height=2cm]{logo.png}
+        };
+    \end{tikzpicture}
+}
+
+% Or at center :
+\titlegraphic{
+  \includegraphics[height=2.5cm]{logo.png}
+}
+```
+
+## 2 columns table of contents
+```tex
+\frametitle{Table of Contents}
+    \begin{columns}[T]
+        \begin{column}{.5\textwidth}
+            \tableofcontents[subsectionstyle=hide, sections={1-4}]
+        \end{column}
+        \begin{column}{.5\textwidth}
+            \tableofcontents[subsectionstyle=hide, sections={5-8}]
+        \end{column}
+    \end{columns}
+```
+
+## Hide table of contents (with section) every section (2 column table of contents)
+```tex
+\AtBeginSection[]{
+    \begin{frame}<beamer>
+        \frametitle{Table of Contents}
+        \begin{columns}[T]
+            \begin{column}{.5\textwidth}
+                \tableofcontents[currentsection, subsectionstyle=hide, sections=1-4]
+            \end{column}
+            \begin{column}{.5\textwidth}
+                \tableofcontents[currentsection, subsectionstyle=hide, sections=5-8]
+            \end{column}
+        \end{columns}
+        % \tableofcontents[currentsection, subsectionstyle=hide]
+    \end{frame}
 }
 ```
