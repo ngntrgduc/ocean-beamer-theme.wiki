@@ -87,3 +87,20 @@ Add this to the `AtBeginSection` setup
     subsectionstyle=show/shaded/hide
 ]
 ```
+
+## Change enumerate bullet style
+```tex
+% Enumerate bullets style
+\setbeamertemplate{enumerate item}{
+  \usebeamercolor{item projected}
+  \raisebox{1pt}{\colorbox{ocean}{\color{white}\footnotesize\insertenumlabel}}
+}
+\setbeamertemplate{enumerate subitem}{
+  \usebeamercolor{item projected}
+  \raisebox{0.75pt}{\colorbox{ocean}{\color{white}\scriptsize\insertenumlabel.\insertsubenumlabel}}
+}
+\setbeamertemplate{enumerate subsubitem}{
+  \usebeamercolor{item projected}
+  \raisebox{0.5pt}{\colorbox{ocean}{\color{white}\scriptsize\insertenumlabel.\insertsubenumlabel.\insertsubsubenumlabel}}
+}
+```
